@@ -68,3 +68,8 @@ The `contacts.txt` file is created automatically when contacts are saved.
 
 ## 8. Conclusion
 This project demonstrates the basic concepts of C programming through a practical contact management application. It provides a simple way to store, view, search, and delete contact information.
+## Project Flowchart
+
+The following flowchart illustrates the working process of our Contact Management System.
+
+[View Contact Management System Flowchart (PDF)](contact_management_flowchart.pdf)
